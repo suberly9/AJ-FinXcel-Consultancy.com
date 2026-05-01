@@ -69,7 +69,7 @@ p{
 
 }
 .header{
-    background: radial-gradient(#fff, #ffd6d6);
+   background-image: linear-gradient(to top, #e6e9f0 0%, #eef1f5 100%);
 }
 .header .row{
     margin-top: 70px;
@@ -144,13 +144,13 @@ h4{
 /*--------- footer --------*/
 
 .footer{
-    background: #000;
+    background-image: linear-gradient(-225deg, #5D9FFF 0%, #B8DCFF 48%, #6BBBFF 100%);
     color: #8a8a8a;
     font-size: 14px;
     padding: 60px 0 20px;
 }
 .footer p{
-    color: #8a8a8a;
+    color: #000066;
 }
 .footer h3{
     color: #fff;
